@@ -10,7 +10,6 @@ I build tools that help IT teams deploy devices and troubleshoot problems. I use
 | --- | --- |
 | [Windows hardware compatibility checker](https://github.com/tariqurrahman/Hardware-Compatibility-Checker) | I co-developed a PowerShell tool that lets support staff compare a personal computer against campus requirements in one view. |
 | [Unix-style command interpreter](https://github.com/tariqurrahman/Java-commandline-Interpreter) | Follow a command from the prompt through the Java parser to a file or directory operation. |
-| [CPU scheduling lab](https://github.com/tariqurrahman/CPUScheduler) | Compare four scheduling algorithms and experiment with how time slices affect waiting times. |
 | [Multithreaded matrix multiplication](https://github.com/tariqurrahman/Multithreaded-Matrix-Multiplication) | Explore how Java worker threads share a queue and how buffer capacity affects execution. |
 
 ## Engineering interests
